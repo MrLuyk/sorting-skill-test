@@ -1,0 +1,15 @@
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.AssemblyInfoInputs.cache
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.AssemblyInfo.cs
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.csproj.CoreCompileInputs.cache
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.sourcelink.json
+/workspaces/sorting-skill-test/bin/Debug/net10.0/sorting-skill-test
+/workspaces/sorting-skill-test/bin/Debug/net10.0/sorting-skill-test.deps.json
+/workspaces/sorting-skill-test/bin/Debug/net10.0/sorting-skill-test.runtimeconfig.json
+/workspaces/sorting-skill-test/bin/Debug/net10.0/sorting-skill-test.dll
+/workspaces/sorting-skill-test/bin/Debug/net10.0/sorting-skill-test.pdb
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.dll
+/workspaces/sorting-skill-test/obj/Debug/net10.0/refint/sorting-skill-test.dll
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.pdb
+/workspaces/sorting-skill-test/obj/Debug/net10.0/sorting-skill-test.genruntimeconfig.cache
+/workspaces/sorting-skill-test/obj/Debug/net10.0/ref/sorting-skill-test.dll
